@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hermes MCP Catalog — 22+ готовых MCP-серверов</title>
+    <meta name="description" content="Каталог MCP-серверов для Hermes Agent: freelance, AI-агенты, Telegram, code, deploy, docs, design. Open source, MIT, production-ready.">
+    <meta property="og:title" content="Hermes MCP Catalog">
+    <meta property="og:description" content="22+ production-ready MCP для Hermes Agent">
+    <style>
+        :root {
+            --bg: #0a0a0a; --fg: #fff; --muted: #999; --accent: #7ee787; --secondary: #79c0ff;
+            --card-bg: #161616; --border: #262626;
+        }
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body {
+            background: radial-gradient(ellipse at top, #1a3a1a 0%, var(--bg) 60%);
+            color: var(--fg); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.6; min-height: 100vh;
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+        .hero { padding: 100px 0 60px; text-align: center; }
+        h1 {
+            font-size: 64px; margin-bottom: 16px;
+            background: linear-gradient(135deg, var(--accent), var(--secondary));
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+        }
+        .tagline { font-size: 22px; opacity: 0.7; max-width: 700px; margin: 0 auto 24px; }
+        .stats { display: flex; justify-content: center; gap: 40px; margin-top: 32px; flex-wrap: wrap; }
+        .stat-num { font-size: 36px; font-weight: 700; color: var(--accent); }
+        .stat-label { font-size: 13px; opacity: 0.6; text-transform: uppercase; letter-spacing: 1px; }
+        .search {
+            width: 100%; padding: 16px 20px; background: var(--card-bg); border: 1px solid var(--border);
+            border-radius: 12px; color: var(--fg); font-size: 16px; margin-bottom: 20px; font-family: inherit;
+        }
+        .search:focus { outline: none; border-color: var(--accent); }
+        .categories { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+        .cat-btn {
+            background: var(--card-bg); border: 1px solid var(--border); color: var(--fg);
+            padding: 8px 16px; border-radius: 8px; cursor: pointer; font-size: 14px; transition: all 0.2s;
+        }
+        .cat-btn:hover { border-color: var(--accent); }
+        .cat-btn.active { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+        .results-count { margin-bottom: 24px; opacity: 0.7; font-size: 14px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
+        .card {
+            background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px;
+            padding: 24px; transition: all 0.2s; display: block; text-decoration: none; color: inherit;
+        }
+        .card.hidden { display: none; }
+        .card:hover { border-color: var(--accent); transform: translateY(-2px); background: #1a1a1a; }
+        .card-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+        .card-head h3 { font-size: 18px; font-weight: 600; }
+        .badge { background: var(--accent); color: var(--bg); padding: 2px 8px; border-radius: 4px; font-size: 11px; font-weight: 600; }
+        .card-desc { font-size: 14px; opacity: 0.7; margin-bottom: 16px; min-height: 60px; }
+        .card-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+        .tag { font-size: 11px; background: var(--bg); border: 1px solid var(--border); padding: 2px 8px; border-radius: 4px; opacity: 0.8; }
+        .card-foot { display: flex; justify-content: space-between; align-items: center; font-size: 13px; }
+        .tools { color: var(--accent); font-weight: 600; }
+        .arrow { color: var(--secondary); font-weight: 600; }
+        footer { padding: 40px 0; text-align: center; opacity: 0.5; border-top: 1px solid var(--border); margin-top: 60px; }
+        footer a { color: var(--accent); }
+        @media (max-width: 768px) {
+            h1 { font-size: 40px; }
+            .tagline { font-size: 18px; }
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <div class="container">
+            <h1>Hermes MCP Catalog</h1>
+            <p class="tagline">MCP-серверы для Hermes Agent. Production-ready. Open source. MIT.</p>
+            <div class="stats">
+                <div><div class="stat-num">22</div><div class="stat-label">MCP готовы</div></div>
+                <div><div class="stat-num">114+</div><div class="stat-label">tools всего</div></div>
+                <div><div class="stat-num">9</div><div class="stat-label">категорий</div></div>
+            </div>
+        </div>
+    </section>
+    <div class="container">
+        <input type="search" id="search" placeholder="Поиск MCP..." class="search">
+        <div class="categories"><button class="cat-btn active" data-cat="all">🗂 Все</button>
+<button class="cat-btn" data-cat="freelance">💰 Freelance</button>
+<button class="cat-btn" data-cat="ai">🤖 AI-агенты</button>
+<button class="cat-btn" data-cat="telegram">✈️ Telegram</button>
+<button class="cat-btn" data-cat="code">💻 Code</button>
+<button class="cat-btn" data-cat="deploy">🚀 Deploy</button>
+<button class="cat-btn" data-cat="docs">📄 Документы</button>
+<button class="cat-btn" data-cat="design">🎨 Design</button>
+<button class="cat-btn" data-cat="ru-market">🇷🇺 РФ рынок</button></div>
+        <div class="results-count" id="count">Найдено: <strong>22</strong> MCP</div>
+        <div class="grid" id="grid"><article class="card" data-category="freelance" data-name="kwork gig studio" data-tags="kwork фриланс ai-аудит обложка vision-чекер">
+    <div class="card-head">
+        <h3>Kwork Gig Studio</h3><span class="badge">★</span>
+    </div>
+    <p class="card-desc">Единый MCP-сервер для создания и публикации кворков на Kwork. От идеи до публикации за 15 минут.</p>
+    <div class="card-tags"><span class="tag">kwork</span> <span class="tag">фриланс</span> <span class="tag">AI-аудит</span> <span class="tag">обложка</span> <span class="tag">vision-чекер</span></div>
+    <div class="card-foot">
+        <span class="tools">5 tools</span>
+        <a href="https://github.com/shekelstrong/kwork-gig-studio" target="_blank" rel="noopener" class="arrow">GitHub →</a>
+    </div>
+</article>
+<article class="card" data-category="freelance" data-name="hh apply suite" data-tags="hh.ru vacancy ats cover-letter hr">
+    <div class="card-head">
+        <h3>HH Apply Suite</h3>
+    </div>
+    <p class="card-desc">Отклик на вакансии hh.ru: парсинг, ресёрч GitHub, сопровод 150-220 слов, ответы HR.</p>
+    <div class="card-tags"><span class="tag">hh.ru</span> <span class="tag">vacancy</span> <span class="tag">ATS</span> <span class="tag">cover-letter</span> <span class="tag">HR</span></div>
+    <div class="card-foot">
+        <span class="tools">5 tools</span>
+        <a href="https://github.com/shekelstrong/hh-apply-suite" target="_blank" rel="noopener" class="arrow">GitHub →</a>
+    </div>
+</article>
+<article class="card" data-category="freelance" data-name="freelance launcher" data-tags="фриланс портфолио tenchat vc youtube">
+    <div class="card-head">
+        <h3>Freelance Launcher</h3>
+    </div>
+    <p class="card-desc">Запуск фрилансера с нуля. Портфолио + кворки + постинг в TenChat/VC/YouTube.</p>
+    <div class="card-tags"><span class="tag">фриланс</span> <span class="tag">портфолио</span> <span class="tag">TenChat</span> <span class="tag">VC</span> <span class="tag">YouTube</span></div>
+    <div class="card-foot">
+        <span class="tools">5 tools</span>
+        <a href="https://github.com/shekelstrong/freelance-launcher" target="_blank" rel="noopener" class="arrow">GitHub →</a>
+    </div>
+</article>
+<article class="card" data-category="freelance" data-name="freelance revenue kit" data-tags="доход kwork plati lolzteam tenchat">
+    <div class="card-head">
+        <h3>Freelance Revenue Kit</h3>
+    </div>
+    <p class="card-desc">Стратегии дохода фрилансера. План первого дохода за 7 дней, параллельные каналы, экстренные стратегии.</p>
+    <div class="card-tags"><span class="tag">доход</span> <span class="tag">Kwork</span> <span class="tag">Plati</span> <span class="tag">LolzTeam</span> <span class="tag">TenChat</span></div>
+    <div class="card-foot">
+        <span class="tools">4 tools</span>
+        <a href="https://github.com/shekelstrong/freelance-revenue-kit" target="_blank" rel="noopener" class="arrow">GitHub →</a>
+    </div>
+</article>
+<article class="card" data-category="ai" data-name="ai agent factory" data-tags="ai-agent n8n workflow openrouter">
+    <div class="card-head">
+        <h3>AI Agent Factory</h3><span class="badge">★</span>
+    </div>
+    <p class="card-desc">Конструктор AI-агентов через n8n. Описание задачи → n8n workflow → деплой → мониторинг.</p>
+    <div class="card-tags"><span class="tag">AI-agent</span> <span class="tag">n8n</span> <span class="tag">workflow</span> <span class="tag">OpenRouter</span></div>
+    <div class="card-foot">
+        <span class="tools">5 tools</span>
+        <a href="https://github.com/shekelstrong/ai-agent-factory" target="_blank" rel="noopener" class="arrow">GitHub →</a>
+    </div>
+</article>
+<article class="card" data-category="ai" data-name="agent to prod" data-tags="production monitoring scale post-mortem">
+    <div class="card-head">
+        <h3>Agent to Prod</h3>
+    </div>
+    <p class="card-desc">AI-агент от ТЗ до production. Архитектура, MVP, деплой, мониторинг, масштабирование, пост-мортем.</p>
+    <div class="card-tags"><span class="tag">production</span> <span class="tag">monitoring</span> <span class="tag">scale</span> <span class="tag">post-mortem</span></div>
+    <div class="card-foot">
+        <span class="tools">6 tools</span>
+        <a href="https://github.com/shekelstrong/agent-to-prod" target="_blank" rel="noopener" class="arrow">GitHub →</a>
+    </div>
+</article>
+<article class="card" data-category="ai" data-name="llm reliability kit" data-tags="llm fallback retry openai anthropic">
+    <div class="card-head">
+        <h3>LLM Reliability Kit</h3>
+    </div>
+    <p class="card-desc">Надёжность LLM-приложений. Парсинг ответов, fallback-цепочки, выбор провайдера, retry-стратегии.</p>
+    <div class="card-tags"><span class="tag">LLM</span> <span class="tag">fallback</span> <span class="tag">retry</span> <span class="tag">OpenAI</span> <span class="tag">Anthropic</span></div>
+    <div class="card-foot">
+        <span class="tools">5 tools</span>
+        <a href="https://github.com/shekelstrong/llm-reliability-kit" target="_blank" rel="noopener" class="arrow">GitHub →</a>
+    </div>
+</article>
+<article class="card" data-category="ai" data-name="llm unit economics" data-tags="юнит-экономика tokens margin провайдеры">
+    <div class="card-head">
+        <h3>LLM Unit Economics</h3>
+    </div>
+    <p class="card-desc">Юнит-экономика LLM-продукта. Стоимость токенов, gross margin, break-even, сравнение провайдеров.</p>
+    <div class="card-tags"><span class="tag">юнит-экономика</span> <span class="tag">tokens</span> <span class="tag">margin</span> <span class="tag">провайдеры</span></div>
+    <div class="card-foot">
+        <span class="tools">5 tools</span>
+        <a href="https://github.com/shekelstrong/llm-unit-econ" target="_blank" rel="noopener" class="arrow">GitHub →</a>
+    </div>
+</article>
+<article class="card" data-category="ai" data-name="hermes memory pro" data-tags="memory rag knowledge-base wiki">
+    <div class="card-head">
+        <h3>Hermes Memory Pro</h3>
+    </div>
+    <p class="card-desc">Премиум memory layer для AI-агентов. Сжатие контекста, RAG-поиск, knowledge base, observations.</p>
+    <div class="card-tags"><span class="tag">memory</span> <span class="tag">RAG</span> <span class="tag">knowledge-base</span> <span class="tag">wiki</span></div>
+    <div class="card-foot">
+        <span class="tools">7 tools</span>
+        <a href="https://github.com/shekelstrong/hermes-memory-pro" target="_blank" rel="noopener" class="arrow">GitHub →</a>
+    </div>
+</article>
+<article class="card" data-category="telegram" data-name="telegram suite" data-tags="telegram aiogram mini app docker">
+    <div class="card-head">
+        <h3>Telegram Suite</h3><span class="badge">★</span>
+    </div>
+    <p class="card-desc">Telegram-боты (aiogram 3) и Mini Apps. Шаблоны, деплой, отладка, форматирование.</p>
+    <div class="card-tags"><span class="tag">telegram</span> <span class="tag">aiogram</span> <span class="tag">Mini App</span> <span class="tag">Docker</span></div>
+    <div class="card-foot">
+        <span class="tools">5 tools</span>
+        <a href="https://github.com/shekelstrong/telegram-suite" target="_blank" rel="noopener" class="arrow">GitHub →</a>
+    </div>
+</article>
+<article class="card" data-category="telegram" data-name="vk-tg bridge" data-tags="vk telegram мост парсинг">
+    <div class="card-head">
+        <h3>VK-TG Bridge</h3>
+    </div>
+    <p class="card-desc">Мост VK → Telegram. Парсинг постов, фильтрация, форматирование, end-to-end пайплайн.</p>
+    <div class="card-tags"><span class="tag">VK</span> <span class="tag">Telegram</span> <span class="tag">мост</span> <span class="tag">парсинг</span></div>
+    <div class="card-foot">
+        <span class="tools">4 tools</span>
+        <a href="https://github.com/shekelstrong/vk-tg-bridge" target="_blank" rel="noopener" class="arrow">GitHub →</a>
+    </div>
+</article>
+<article class="card" data-category="code" data-name="engineering playbook" data-tags="tdd debugging ddd prd refactoring">
+    <div class="card-head">
+        <h3>Engineering Playbook</h3>
+    </div>
+    <p class="card-desc">Engineering workflow от Matt Pocock: TDD red-green-refactor, 4-phase debugging, DDD, TDD, PRD→issues.</p>
+    <div class="card-tags"><span class="tag">TDD</span> <span class="tag">debugging</span> <span class="tag">DDD</span> <span class="tag">PRD</span> <span class="tag">refactoring</span></div>
+    <div class="card-foot">
+        <span class="tools">5 tools</span>
+        <a href="https://github.com/shekelstrong/engineering-playbook" target="_blank" rel="noopener" class="arrow">GitHub →</a>
+    </div>
+</article>
+<article class="card" data-category="code" data-name="code craft suite" data-tags="debugging refactoring kb-audit simplify">
+    <div class="card-head">
+        <h3>Code Craft Suite</h3>
+    </div>
+    <p class="card-desc">Качество кода. 4-phase debugging, планирование, декомпозиция, рефакторинг, KB-аудит.</p>
+    <div class="card-tags"><span class="tag">debugging</span> <span class="tag">refactoring</span> <span class="tag">KB-audit</span> <span class="tag">simplify</span></div>
+    <div class="card-foot">
+        <span class="tools">6 tools</span>
+        <a href="https://github.com/shekelstrong/code-craft-suite" target="_blank" rel="noopener" class="arrow">GitHub →</a>
+    </div>
+</article>
+<article class="card" data-category="code" data-name="repo auditor" data-tags="github audit quality honesty">
+    <div class="card-head">
+        <h3>Repo Auditor</h3>
+    </div>
+    <p class="card-desc">Аудит GitHub-репозиториев. Структура, качество кода, честность README, финальный verdict.</p>
+    <div class="card-tags"><span class="tag">github</span> <span class="tag">audit</span> <span class="tag">quality</span> <span class="tag">honesty</span></div>
+    <div class="card-foot">
+        <span class="tools">5 tools</span>
+        <a href="https://github.com/shekelstrong/repo-auditor" target="_blank" rel="noopener" class="arrow">GitHub →</a>
+    </div>
+</article>
+<article class="card" data-category="deploy" data-name="deploy stack" data-tags="docker github actions vps vercel layero">
+    <div class="card-head">
+        <h3>Deploy Stack</h3>
+    </div>
+    <p class="card-desc">Деплой Python-сервисов, Telegram-ботов, фронтендов на VPS (Docker + GitHub Actions), Vercel, Layero.</p>
+    <div class="card-tags"><span class="tag">Docker</span> <span class="tag">GitHub Actions</span> <span class="tag">VPS</span> <span class="tag">Vercel</span> <span class="tag">Layero</span></div>
+    <div class="card-foot">
+        <span class="tools">6 tools</span>
+        <a href="https://github.com/shekelstrong/deploy-stack" target="_blank" rel="noopener" class="arrow">GitHub →</a>
+    </div>
+</article>
+<article class="card" data-category="deploy" data-name="landing launcher" data-tags="landing vercel layero copy layout">
+    <div class="card-head">
+        <h3>Landing Launcher</h3>
+    </div>
+    <p class="card-desc">Лендинг от ТЗ до деплоя. Ресёрч конкурентов, copy (3 тона), layout (4 типа), деплой на Vercel или Layero.</p>
+    <div class="card-tags"><span class="tag">landing</span> <span class="tag">Vercel</span> <span class="tag">Layero</span> <span class="tag">copy</span> <span class="tag">layout</span></div>
+    <div class="card-foot">
+        <span class="tools">5 tools</span>
+        <a href="https://github.com/shekelstrong/landing-launcher" target="_blank" rel="noopener" class="arrow">GitHub →</a>
+    </div>
+</article>
+<article class="card" data-category="deploy" data-name="infra security scan" data-tags="security linux windows github ioc">
+    <div class="card-head">
+        <h3>Infra Security Scan</h3>
+    </div>
+    <p class="card-desc">Security scan инфраструктуры. Linux через SSH, Windows через PowerShell, GitHub org. IOC + report.</p>
+    <div class="card-tags"><span class="tag">security</span> <span class="tag">Linux</span> <span class="tag">Windows</span> <span class="tag">GitHub</span> <span class="tag">IOC</span></div>
+    <div class="card-foot">
+        <span class="tools">5 tools</span>
+        <a href="https://github.com/shekelstrong/infra-security-scan" target="_blank" rel="noopener" class="arrow">GitHub →</a>
+    </div>
+</article>
+<article class="card" data-category="docs" data-name="doc factory" data-tags="pdf docx pptx xlsx cyrillic">
+    <div class="card-head">
+        <h3>Doc Factory</h3>
+    </div>
+    <p class="card-desc">Генерация документов: PDF (cyrillic), DOCX, PPTX, XLSX из markdown. Графики через matplotlib.</p>
+    <div class="card-tags"><span class="tag">PDF</span> <span class="tag">DOCX</span> <span class="tag">PPTX</span> <span class="tag">XLSX</span> <span class="tag">cyrillic</span></div>
+    <div class="card-foot">
+        <span class="tools">6 tools</span>
+        <a href="https://github.com/shekelstrong/doc-factory" target="_blank" rel="noopener" class="arrow">GitHub →</a>
+    </div>
+</article>
+<article class="card" data-category="docs" data-name="youtube studio" data-tags="youtube транскрипт сценарий thumbnail viral">
+    <div class="card-head">
+        <h3>YouTube Studio</h3>
+    </div>
+    <p class="card-desc">YouTube-креатор. Транскрипты, сценарии, thumbnails, реверс-инжиниринг viral видео, идеи.</p>
+    <div class="card-tags"><span class="tag">YouTube</span> <span class="tag">транскрипт</span> <span class="tag">сценарий</span> <span class="tag">thumbnail</span> <span class="tag">viral</span></div>
+    <div class="card-foot">
+        <span class="tools">5 tools</span>
+        <a href="https://github.com/shekelstrong/youtube-studio" target="_blank" rel="noopener" class="arrow">GitHub →</a>
+    </div>
+</article>
+<article class="card" data-category="docs" data-name="visual studio" data-tags="p5.js svg excalidraw ascii pixel-art">
+    <div class="card-head">
+        <h3>Visual Studio</h3>
+    </div>
+    <p class="card-desc">Генерация визуального контента: p5.js арт, SVG/Excalidraw диаграммы, ASCII-арт, пиксель-арт.</p>
+    <div class="card-tags"><span class="tag">p5.js</span> <span class="tag">SVG</span> <span class="tag">Excalidraw</span> <span class="tag">ASCII</span> <span class="tag">pixel-art</span></div>
+    <div class="card-foot">
+        <span class="tools">4 tools</span>
+        <a href="https://github.com/shekelstrong/visual-studio" target="_blank" rel="noopener" class="arrow">GitHub →</a>
+    </div>
+</article>
+<article class="card" data-category="design" data-name="design system mcp" data-tags="ui design-system a11y wcag dieter rams">
+    <div class="card-head">
+        <h3>Design System MCP</h3>
+    </div>
+    <p class="card-desc">Дизайн-системы и UI-ревью. 5 направлений критики, design tokens, WCAG a11y, поиск UI-паттернов.</p>
+    <div class="card-tags"><span class="tag">UI</span> <span class="tag">design-system</span> <span class="tag">a11y</span> <span class="tag">WCAG</span> <span class="tag">Dieter Rams</span></div>
+    <div class="card-foot">
+        <span class="tools">6 tools</span>
+        <a href="https://github.com/shekelstrong/design-system-mcp" target="_blank" rel="noopener" class="arrow">GitHub →</a>
+    </div>
+</article>
+<article class="card" data-category="ru-market" data-name="ru ai saas template" data-tags="рф supabase юkassa cryptobot 152-фз">
+    <div class="card-head">
+        <h3>RU AI SaaS Template</h3>
+    </div>
+    <p class="card-desc">Архитектурный шаблон AI-SaaS для РФ рынка. Supabase + OpenRouter + Layero + ЮKassa + Cryptobot + Telegram Stars.</p>
+    <div class="card-tags"><span class="tag">РФ</span> <span class="tag">Supabase</span> <span class="tag">ЮKassa</span> <span class="tag">Cryptobot</span> <span class="tag">152-ФЗ</span></div>
+    <div class="card-foot">
+        <span class="tools">5 tools</span>
+        <a href="https://github.com/shekelstrong/ru-ai-saas-template" target="_blank" rel="noopener" class="arrow">GitHub →</a>
+    </div>
+</article></div>
+    </div>
+    <footer>
+        <div class="container">
+            <p>Made by <a href="https://github.com/shekelstrong">@shekelstrong</a> · <a href="https://github.com/nousresearch/hermes-agent">Hermes Agent</a> · MIT</p>
+        </div>
+    </footer>
+    <script>
+        const search = document.getElementById('search');
+        const grid = document.getElementById('grid');
+        const count = document.getElementById('count');
+        const cards = document.querySelectorAll('.card');
+        const catBtns = document.querySelectorAll('.cat-btn');
+        let activeCat = 'all';
+
+        function filter() {
+            const q = search.value.toLowerCase();
+            let visible = 0;
+            cards.forEach(card => {
+                const matchCat = activeCat === 'all' || card.dataset.category === activeCat;
+                const matchQuery = !q || card.dataset.name.includes(q) || card.dataset.tags.includes(q);
+                if (matchCat && matchQuery) {
+                    card.classList.remove('hidden');
+                    visible++;
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+            count.innerHTML = 'Найдено: <strong>' + visible + '</strong> MCP';
+        }
+
+        catBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                catBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                activeCat = btn.dataset.cat;
+                filter();
+            });
+        });
+        search.addEventListener('input', filter);
+    </script>
+</body>
+</html>

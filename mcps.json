@@ -1,0 +1,420 @@
+{
+  "mcps": [
+    {
+      "slug": "kwork-gig-studio",
+      "name": "Kwork Gig Studio",
+      "description": "Единый MCP-сервер для создания и публикации кворков на Kwork. От идеи до публикации за 15 минут.",
+      "category": "freelance",
+      "tags": [
+        "kwork",
+        "фриланс",
+        "AI-аудит",
+        "обложка",
+        "vision-чекер"
+      ],
+      "repo": "https://github.com/shekelstrong/kwork-gig-studio",
+      "tools": 5,
+      "stack": "Python 3.11+",
+      "featured": true,
+      "install": "git clone https://github.com/shekelstrong/kwork-gig-studio && cd kwork-gig-studio && pip install -r requirements.txt"
+    },
+    {
+      "slug": "hh-apply-suite",
+      "name": "HH Apply Suite",
+      "description": "Отклик на вакансии hh.ru: парсинг, ресёрч GitHub, сопровод 150-220 слов, ответы HR.",
+      "category": "freelance",
+      "tags": [
+        "hh.ru",
+        "vacancy",
+        "ATS",
+        "cover-letter",
+        "HR"
+      ],
+      "repo": "https://github.com/shekelstrong/hh-apply-suite",
+      "tools": 5,
+      "stack": "Python 3.11+",
+      "install": "git clone https://github.com/shekelstrong/hh-apply-suite && cd hh-apply-suite && pip install -r requirements.txt"
+    },
+    {
+      "slug": "freelance-launcher",
+      "name": "Freelance Launcher",
+      "description": "Запуск фрилансера с нуля. Портфолио + кворки + постинг в TenChat/VC/YouTube.",
+      "category": "freelance",
+      "tags": [
+        "фриланс",
+        "портфолио",
+        "TenChat",
+        "VC",
+        "YouTube"
+      ],
+      "repo": "https://github.com/shekelstrong/freelance-launcher",
+      "tools": 5,
+      "stack": "Python 3.11+",
+      "install": "git clone https://github.com/shekelstrong/freelance-launcher && cd freelance-launcher && pip install -r requirements.txt"
+    },
+    {
+      "slug": "freelance-revenue-kit",
+      "name": "Freelance Revenue Kit",
+      "description": "Стратегии дохода фрилансера. План первого дохода за 7 дней, параллельные каналы, экстренные стратегии.",
+      "category": "freelance",
+      "tags": [
+        "доход",
+        "Kwork",
+        "Plati",
+        "LolzTeam",
+        "TenChat"
+      ],
+      "repo": "https://github.com/shekelstrong/freelance-revenue-kit",
+      "tools": 4,
+      "stack": "Python 3.11+",
+      "install": "git clone https://github.com/shekelstrong/freelance-revenue-kit && cd freelance-revenue-kit && pip install -r requirements.txt"
+    },
+    {
+      "slug": "ai-agent-factory",
+      "name": "AI Agent Factory",
+      "description": "Конструктор AI-агентов через n8n. Описание задачи → n8n workflow → деплой → мониторинг.",
+      "category": "ai",
+      "tags": [
+        "AI-agent",
+        "n8n",
+        "workflow",
+        "OpenRouter"
+      ],
+      "repo": "https://github.com/shekelstrong/ai-agent-factory",
+      "tools": 5,
+      "stack": "Python 3.11+ + n8n",
+      "featured": true,
+      "install": "git clone https://github.com/shekelstrong/ai-agent-factory && cd ai-agent-factory && pip install -r requirements.txt"
+    },
+    {
+      "slug": "agent-to-prod",
+      "name": "Agent to Prod",
+      "description": "AI-агент от ТЗ до production. Архитектура, MVP, деплой, мониторинг, масштабирование, пост-мортем.",
+      "category": "ai",
+      "tags": [
+        "production",
+        "monitoring",
+        "scale",
+        "post-mortem"
+      ],
+      "repo": "https://github.com/shekelstrong/agent-to-prod",
+      "tools": 6,
+      "stack": "Python 3.11+",
+      "install": "git clone https://github.com/shekelstrong/agent-to-prod && cd agent-to-prod && pip install -r requirements.txt"
+    },
+    {
+      "slug": "llm-reliability-kit",
+      "name": "LLM Reliability Kit",
+      "description": "Надёжность LLM-приложений. Парсинг ответов, fallback-цепочки, выбор провайдера, retry-стратегии.",
+      "category": "ai",
+      "tags": [
+        "LLM",
+        "fallback",
+        "retry",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "repo": "https://github.com/shekelstrong/llm-reliability-kit",
+      "tools": 5,
+      "stack": "Python 3.11+",
+      "install": "git clone https://github.com/shekelstrong/llm-reliability-kit && cd llm-reliability-kit && pip install -r requirements.txt"
+    },
+    {
+      "slug": "llm-unit-econ",
+      "name": "LLM Unit Economics",
+      "description": "Юнит-экономика LLM-продукта. Стоимость токенов, gross margin, break-even, сравнение провайдеров.",
+      "category": "ai",
+      "tags": [
+        "юнит-экономика",
+        "tokens",
+        "margin",
+        "провайдеры"
+      ],
+      "repo": "https://github.com/shekelstrong/llm-unit-econ",
+      "tools": 5,
+      "stack": "Python 3.11+",
+      "install": "git clone https://github.com/shekelstrong/llm-unit-econ && cd llm-unit-econ && pip install -r requirements.txt"
+    },
+    {
+      "slug": "hermes-memory-pro",
+      "name": "Hermes Memory Pro",
+      "description": "Премиум memory layer для AI-агентов. Сжатие контекста, RAG-поиск, knowledge base, observations.",
+      "category": "ai",
+      "tags": [
+        "memory",
+        "RAG",
+        "knowledge-base",
+        "wiki"
+      ],
+      "repo": "https://github.com/shekelstrong/hermes-memory-pro",
+      "tools": 7,
+      "stack": "Python 3.11+",
+      "install": "git clone https://github.com/shekelstrong/hermes-memory-pro && cd hermes-memory-pro && pip install -r requirements.txt"
+    },
+    {
+      "slug": "telegram-suite",
+      "name": "Telegram Suite",
+      "description": "Telegram-боты (aiogram 3) и Mini Apps. Шаблоны, деплой, отладка, форматирование.",
+      "category": "telegram",
+      "tags": [
+        "telegram",
+        "aiogram",
+        "Mini App",
+        "Docker"
+      ],
+      "repo": "https://github.com/shekelstrong/telegram-suite",
+      "tools": 5,
+      "stack": "Python 3.11+ + aiogram 3",
+      "featured": true,
+      "install": "git clone https://github.com/shekelstrong/telegram-suite && cd telegram-suite && pip install -r requirements.txt"
+    },
+    {
+      "slug": "vk-tg-bridge",
+      "name": "VK-TG Bridge",
+      "description": "Мост VK → Telegram. Парсинг постов, фильтрация, форматирование, end-to-end пайплайн.",
+      "category": "telegram",
+      "tags": [
+        "VK",
+        "Telegram",
+        "мост",
+        "парсинг"
+      ],
+      "repo": "https://github.com/shekelstrong/vk-tg-bridge",
+      "tools": 4,
+      "stack": "Python 3.11+",
+      "install": "git clone https://github.com/shekelstrong/vk-tg-bridge && cd vk-tg-bridge && pip install -r requirements.txt"
+    },
+    {
+      "slug": "engineering-playbook",
+      "name": "Engineering Playbook",
+      "description": "Engineering workflow от Matt Pocock: TDD red-green-refactor, 4-phase debugging, DDD, TDD, PRD→issues.",
+      "category": "code",
+      "tags": [
+        "TDD",
+        "debugging",
+        "DDD",
+        "PRD",
+        "refactoring"
+      ],
+      "repo": "https://github.com/shekelstrong/engineering-playbook",
+      "tools": 5,
+      "stack": "Python 3.11+ + TypeScript",
+      "install": "git clone https://github.com/shekelstrong/engineering-playbook && cd engineering-playbook && pip install -r requirements.txt"
+    },
+    {
+      "slug": "code-craft-suite",
+      "name": "Code Craft Suite",
+      "description": "Качество кода. 4-phase debugging, планирование, декомпозиция, рефакторинг, KB-аудит.",
+      "category": "code",
+      "tags": [
+        "debugging",
+        "refactoring",
+        "KB-audit",
+        "simplify"
+      ],
+      "repo": "https://github.com/shekelstrong/code-craft-suite",
+      "tools": 6,
+      "stack": "Python 3.11+",
+      "install": "git clone https://github.com/shekelstrong/code-craft-suite && cd code-craft-suite && pip install -r requirements.txt"
+    },
+    {
+      "slug": "repo-auditor",
+      "name": "Repo Auditor",
+      "description": "Аудит GitHub-репозиториев. Структура, качество кода, честность README, финальный verdict.",
+      "category": "code",
+      "tags": [
+        "github",
+        "audit",
+        "quality",
+        "honesty"
+      ],
+      "repo": "https://github.com/shekelstrong/repo-auditor",
+      "tools": 5,
+      "stack": "Python 3.11+",
+      "install": "git clone https://github.com/shekelstrong/repo-auditor && cd repo-auditor && pip install -r requirements.txt"
+    },
+    {
+      "slug": "deploy-stack",
+      "name": "Deploy Stack",
+      "description": "Деплой Python-сервисов, Telegram-ботов, фронтендов на VPS (Docker + GitHub Actions), Vercel, Layero.",
+      "category": "deploy",
+      "tags": [
+        "Docker",
+        "GitHub Actions",
+        "VPS",
+        "Vercel",
+        "Layero"
+      ],
+      "repo": "https://github.com/shekelstrong/deploy-stack",
+      "tools": 6,
+      "stack": "Python 3.11+ + Docker",
+      "install": "git clone https://github.com/shekelstrong/deploy-stack && cd deploy-stack && pip install -r requirements.txt"
+    },
+    {
+      "slug": "landing-launcher",
+      "name": "Landing Launcher",
+      "description": "Лендинг от ТЗ до деплоя. Ресёрч конкурентов, copy (3 тона), layout (4 типа), деплой на Vercel или Layero.",
+      "category": "deploy",
+      "tags": [
+        "landing",
+        "Vercel",
+        "Layero",
+        "copy",
+        "layout"
+      ],
+      "repo": "https://github.com/shekelstrong/landing-launcher",
+      "tools": 5,
+      "stack": "Python 3.11+ + Vite/Next.js",
+      "install": "git clone https://github.com/shekelstrong/landing-launcher && cd landing-launcher && pip install -r requirements.txt"
+    },
+    {
+      "slug": "infra-security-scan",
+      "name": "Infra Security Scan",
+      "description": "Security scan инфраструктуры. Linux через SSH, Windows через PowerShell, GitHub org. IOC + report.",
+      "category": "deploy",
+      "tags": [
+        "security",
+        "Linux",
+        "Windows",
+        "GitHub",
+        "IOC"
+      ],
+      "repo": "https://github.com/shekelstrong/infra-security-scan",
+      "tools": 5,
+      "stack": "Python 3.11+",
+      "install": "git clone https://github.com/shekelstrong/infra-security-scan && cd infra-security-scan && pip install -r requirements.txt"
+    },
+    {
+      "slug": "doc-factory",
+      "name": "Doc Factory",
+      "description": "Генерация документов: PDF (cyrillic), DOCX, PPTX, XLSX из markdown. Графики через matplotlib.",
+      "category": "docs",
+      "tags": [
+        "PDF",
+        "DOCX",
+        "PPTX",
+        "XLSX",
+        "cyrillic"
+      ],
+      "repo": "https://github.com/shekelstrong/doc-factory",
+      "tools": 6,
+      "stack": "Python 3.11+ + reportlab + python-docx",
+      "install": "git clone https://github.com/shekelstrong/doc-factory && cd doc-factory && pip install -r requirements.txt"
+    },
+    {
+      "slug": "youtube-studio",
+      "name": "YouTube Studio",
+      "description": "YouTube-креатор. Транскрипты, сценарии, thumbnails, реверс-инжиниринг viral видео, идеи.",
+      "category": "docs",
+      "tags": [
+        "YouTube",
+        "транскрипт",
+        "сценарий",
+        "thumbnail",
+        "viral"
+      ],
+      "repo": "https://github.com/shekelstrong/youtube-studio",
+      "tools": 5,
+      "stack": "Python 3.11+ + youtube-transcript-api",
+      "install": "git clone https://github.com/shekelstrong/youtube-studio && cd youtube-studio && pip install -r requirements.txt"
+    },
+    {
+      "slug": "visual-studio",
+      "name": "Visual Studio",
+      "description": "Генерация визуального контента: p5.js арт, SVG/Excalidraw диаграммы, ASCII-арт, пиксель-арт.",
+      "category": "docs",
+      "tags": [
+        "p5.js",
+        "SVG",
+        "Excalidraw",
+        "ASCII",
+        "pixel-art"
+      ],
+      "repo": "https://github.com/shekelstrong/visual-studio",
+      "tools": 4,
+      "stack": "Python 3.11+ + pyfiglet",
+      "install": "git clone https://github.com/shekelstrong/visual-studio && cd visual-studio && pip install -r requirements.txt"
+    },
+    {
+      "slug": "design-system-mcp",
+      "name": "Design System MCP",
+      "description": "Дизайн-системы и UI-ревью. 5 направлений критики, design tokens, WCAG a11y, поиск UI-паттернов.",
+      "category": "design",
+      "tags": [
+        "UI",
+        "design-system",
+        "a11y",
+        "WCAG",
+        "Dieter Rams"
+      ],
+      "repo": "https://github.com/shekelstrong/design-system-mcp",
+      "tools": 6,
+      "stack": "Python 3.11+",
+      "install": "git clone https://github.com/shekelstrong/design-system-mcp && cd design-system-mcp && pip install -r requirements.txt"
+    },
+    {
+      "slug": "ru-ai-saas-template",
+      "name": "RU AI SaaS Template",
+      "description": "Архитектурный шаблон AI-SaaS для РФ рынка. Supabase + OpenRouter + Layero + ЮKassa + Cryptobot + Telegram Stars.",
+      "category": "ru-market",
+      "tags": [
+        "РФ",
+        "Supabase",
+        "ЮKassa",
+        "Cryptobot",
+        "152-ФЗ"
+      ],
+      "repo": "https://github.com/shekelstrong/ru-ai-saas-template",
+      "tools": 5,
+      "stack": "Python 3.11+ + FastAPI + Supabase",
+      "install": "git clone https://github.com/shekelstrong/ru-ai-saas-template && cd ru-ai-saas-template && pip install -r requirements.txt"
+    }
+  ],
+  "categories": [
+    {
+      "id": "all",
+      "name": "Все",
+      "emoji": "🗂"
+    },
+    {
+      "id": "freelance",
+      "name": "Freelance",
+      "emoji": "💰"
+    },
+    {
+      "id": "ai",
+      "name": "AI-агенты",
+      "emoji": "🤖"
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram",
+      "emoji": "✈️"
+    },
+    {
+      "id": "code",
+      "name": "Code",
+      "emoji": "💻"
+    },
+    {
+      "id": "deploy",
+      "name": "Deploy",
+      "emoji": "🚀"
+    },
+    {
+      "id": "docs",
+      "name": "Документы",
+      "emoji": "📄"
+    },
+    {
+      "id": "design",
+      "name": "Design",
+      "emoji": "🎨"
+    },
+    {
+      "id": "ru-market",
+      "name": "РФ рынок",
+      "emoji": "🇷🇺"
+    }
+  ]
+}

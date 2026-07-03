@@ -1,0 +1,27 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate index.html exists
+        run: |
+          if [ ! -f index.html ]; then
+            echo "❌ index.html not found"
+            exit 1
+          fi
+          echo "✅ index.html found"
+      - name: Validate JSON
+        run: |
+          if [ -f mcps.json ]; then
+            python3 -c "import json; data = json.load(open('mcps.json')); print(f'✅ mcps.json valid: {len(data[\"mcps\"])} MCPs')"
+          fi
+      - name: Count MCPs in HTML
+        run: |
+          count=$(grep -c 'data-category=' index.html || true)
+          echo "✅ MCPs in index.html: $count"
+          if [ "$count" -lt 20 ]; then
+            echo "❌ Expected at least 20 MCPs"
+            exit 1
+          fi
