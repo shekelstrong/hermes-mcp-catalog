@@ -368,6 +368,22 @@
       "tools": 5,
       "stack": "Python 3.11+ + FastAPI + Supabase",
       "install": "git clone https://github.com/shekelstrong/ru-ai-saas-template && cd ru-ai-saas-template && pip install -r requirements.txt"
+    },
+    {
+      "slug": "altworthy",
+      "name": "Altworthy",
+      "description": "Подбирает альтернативы сервисам крупных технологических компаний, например Gmail. Сравнивает до четырёх продуктов по владельцам, ценам и лицензиям со ссылками на источники и датами проверки.",
+      "category": "ai",
+      "tags": [
+        "поиск",
+        "сравнение",
+        "альтернативы",
+        "Gmail"
+      ],
+      "repo": "https://github.com/robertkeus/altworthy-mcp",
+      "tools": 13,
+      "stack": "Streamable HTTP",
+      "install": "https://altworthy.com/mcp"
     }
   ],
   "categories": [
